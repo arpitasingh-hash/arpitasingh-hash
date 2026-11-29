@@ -22,6 +22,7 @@
 
 ## Featured Projects
 - CSE103 Lab 3 – Git workflows, API interaction and Markdown documentation.
+-  [DeveloperPortfolio](https://github.com/arpitasingh-hash/DeveloperPortfolio) – Linux documentation, Bash scripting, REST API interaction and personal portfolio website.
 
 ## Currently Working On
 - Semester 1 lab projects.
