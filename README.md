@@ -117,16 +117,9 @@ A clothing e-commerce website developed with a focus on visual presentation, str
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=arpitasingh-hash&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitasingh-hash&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
 <img width="90%" src="https://streak-stats.demolab.com?user=arpitasingh-hash&theme=tokyonight&hide_border=true" />
 
 </div>
-
 ---
 
 ## 🌱 CURRENTLY EXPLORING
