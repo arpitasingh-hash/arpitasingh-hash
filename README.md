@@ -1,8 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120F24,50:6846A5,100:B794F4&height=200&section=header&text=ARPITA%20SINGH&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20AI%20%26%20ML&descAlignY=60&descSize=17" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=ARPITA%20SINGH&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%" />
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=C4A1FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Arpita+%F0%9F%91%8B;B.Tech+CSE+(AI+%26+ML)+Student;Exploring+AI+%26+Machine+Learning;Building+creative+digital+experiences;Learn.+Build.+Evolve." />
 
 <br/>
